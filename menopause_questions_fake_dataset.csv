@@ -1,0 +1,385 @@
+question,intent
+j'aimerais savoir si Comment protéger mes os après la ménopause depuis quelque temps,bone_health
+je veux comprendre : Je me sens triste depuis quelque temps,mood_changes
+"s'il te plaît, Je saute des règles depuis plusieurs mois aujourd'hui",cycle_changes
+"bonjour, Dois-je surveiller mon cholestérol depuis quelque temps",heart_health
+j'aimerais savoir si Mes nuits sont très agitées,sleep_issues
+"bonjour, Dois-je surveiller mon cholestérol merci",heart_health
+je veux comprendre : Comment savoir si je suis en périménopause aujourd'hui,cycle_changes
+"bonjour, Quand devrais-je consulter un médecin aujourd'hui",medical_help
+La ménopause peut-elle affecter l'humeur,mood_changes
+Les bouffées de chaleur sont-elles normales est-ce normal,hot_flashes
+"s'il te plaît, La tension artérielle change-t-elle depuis quelque temps",heart_health
+j'aimerais savoir si Je pleure facilement et je ne comprends pas pourquoi aujourd'hui,mood_changes
+"bonjour, Je dors très mal depuis quelques mois est-ce normal",sleep_issues
+question : Comment améliorer mon sommeil aujourd'hui,sleep_issues
+je veux comprendre : Je veux améliorer ma santé cardiaque depuis quelque temps,heart_health
+"s'il te plaît, Comment calmer les sueurs nocturnes que faire",hot_flashes
+question : La ménopause augmente-t-elle le risque d'ostéoporose depuis quelque temps,bone_health
+Comment protéger mes os après la ménopause,bone_health
+Je veux savoir quand consulter aujourd'hui,medical_help
+je veux comprendre : Je saute des règles depuis plusieurs mois aujourd'hui,cycle_changes
+"bonjour, Mon humeur change beaucoup merci",mood_changes
+"s'il te plaît, Est-ce que je dois prendre rendez-vous est-ce normal",medical_help
+question : Comment calmer les sueurs nocturnes depuis quelque temps,hot_flashes
+j'aimerais savoir si Je suis plus anxieuse qu'avant depuis quelque temps,mood_changes
+"bonjour, Le risque cardiovasculaire augmente-t-il depuis quelque temps",heart_health
+je veux comprendre : Quels exercices sont bons pour les os est-ce normal,bone_health
+Je suis plus anxieuse qu'avant merci,mood_changes
+Comment protéger mon coeur,heart_health
+Mes règles arrivent sans prévenir que faire,cycle_changes
+"bonjour, Le sport aide-t-il pendant la ménopause",lifestyle
+Mon humeur change beaucoup depuis quelque temps,mood_changes
+j'aimerais savoir si Mon cycle change beaucoup,cycle_changes
+j'aimerais savoir si Quels signes ne pas ignorer que faire,medical_help
+Le sport aide-t-il pendant la ménopause est-ce normal,lifestyle
+J'ai des bouffées de chaleur la nuit aujourd'hui,hot_flashes
+j'aimerais savoir si J'ai des bouffées de chaleur la nuit est-ce normal,hot_flashes
+"bonjour, Je me réveille trempée la nuit que faire",hot_flashes
+"s'il te plaît, Est-ce que je dois prendre rendez-vous est-ce normal",medical_help
+"s'il te plaît, Est-ce que je dois prendre rendez-vous est-ce normal",medical_help
+"bonjour, L'alimentation peut-elle aider merci",lifestyle
+j'aimerais savoir si Je me sens irritable merci,mood_changes
+question : Je transpire beaucoup pendant mon sommeil,hot_flashes
+j'aimerais savoir si L'alimentation peut-elle aider depuis quelque temps,lifestyle
+Est-ce que la ménopause peut causer l'insomnie,sleep_issues
+Comment calmer les sueurs nocturnes est-ce normal,hot_flashes
+j'aimerais savoir si Quels exercices sont bons pour les os aujourd'hui,bone_health
+j'aimerais savoir si Comment calmer les sueurs nocturnes depuis quelque temps,hot_flashes
+je veux comprendre : Les bouffées de chaleur sont-elles normales depuis quelque temps,hot_flashes
+Je veux prévenir les fractures depuis quelque temps,bone_health
+je veux comprendre : Les bouffées de chaleur sont-elles normales,hot_flashes
+j'aimerais savoir si Pourquoi ai-je soudain très chaud merci,hot_flashes
+Comment gérer le stress est-ce normal,lifestyle
+"bonjour, Dois-je penser au calcium depuis quelque temps",bone_health
+je veux comprendre : Est-ce normal d'avoir des règles différentes depuis quelque temps,cycle_changes
+question : Je suis plus anxieuse qu'avant merci,mood_changes
+je veux comprendre : Quand devrais-je consulter un médecin depuis quelque temps,medical_help
+j'aimerais savoir si Mes règles sont irrégulières,cycle_changes
+"bonjour, La ménopause augmente-t-elle le risque d'ostéoporose est-ce normal",bone_health
+question : Est-ce que la ménopause peut causer l'insomnie aujourd'hui,sleep_issues
+Je suis plus anxieuse qu'avant depuis quelque temps,mood_changes
+"bonjour, Dois-je penser au calcium depuis quelque temps",bone_health
+j'aimerais savoir si Comment gérer le stress merci,lifestyle
+question : Comment améliorer mon sommeil est-ce normal,sleep_issues
+"bonjour, Que puis-je faire naturellement pour me sentir mieux que faire",lifestyle
+"bonjour, Dois-je surveiller mon cholestérol",heart_health
+"bonjour, Je pleure facilement et je ne comprends pas pourquoi depuis quelque temps",mood_changes
+"bonjour, Dois-je penser au calcium aujourd'hui",bone_health
+je veux comprendre : Mes nuits sont très agitées que faire,sleep_issues
+"s'il te plaît, Quels exercices sont bons pour les os que faire",bone_health
+je veux comprendre : J'ai des bouffées de chaleur la nuit,hot_flashes
+"s'il te plaît, Comment gérer le stress",lifestyle
+"bonjour, Mes règles sont irrégulières depuis quelque temps",cycle_changes
+je veux comprendre : Je veux améliorer ma santé cardiaque est-ce normal,heart_health
+Le sport aide-t-il pendant la ménopause merci,lifestyle
+je veux comprendre : Je veux savoir quand consulter,medical_help
+Je suis fatiguée parce que je ne dors pas aujourd'hui,sleep_issues
+question : Quels symptômes sont inquiétants depuis quelque temps,medical_help
+"s'il te plaît, Je veux savoir quand consulter merci",medical_help
+je veux comprendre : La tension artérielle change-t-elle que faire,heart_health
+Je veux savoir quand consulter depuis quelque temps,medical_help
+j'aimerais savoir si Quelles habitudes sont utiles est-ce normal,lifestyle
+Quels signes ne pas ignorer est-ce normal,medical_help
+"bonjour, Que puis-je faire naturellement pour me sentir mieux est-ce normal",lifestyle
+"bonjour, Je pleure facilement et je ne comprends pas pourquoi aujourd'hui",mood_changes
+question : Je me réveille souvent la nuit merci,sleep_issues
+je veux comprendre : Comment améliorer mon sommeil que faire,sleep_issues
+"s'il te plaît, Est-ce que je dois prendre rendez-vous est-ce normal",medical_help
+je veux comprendre : Dois-je penser au calcium que faire,bone_health
+"s'il te plaît, Je transpire beaucoup pendant mon sommeil",hot_flashes
+"bonjour, Comment gérer le stress merci",lifestyle
+"s'il te plaît, Mes règles sont irrégulières merci",cycle_changes
+"bonjour, Quels symptômes sont inquiétants merci",medical_help
+j'aimerais savoir si Est-ce que la ménopause peut causer l'insomnie est-ce normal,sleep_issues
+"s'il te plaît, Je me réveille souvent la nuit aujourd'hui",sleep_issues
+Je transpire beaucoup pendant mon sommeil,hot_flashes
+j'aimerais savoir si Quand devrais-je consulter un médecin est-ce normal,medical_help
+"bonjour, La ménopause influence-t-elle le coeur aujourd'hui",heart_health
+Mon humeur change beaucoup que faire,mood_changes
+"s'il te plaît, Je suis plus anxieuse qu'avant",mood_changes
+j'aimerais savoir si Je veux améliorer ma santé cardiaque depuis quelque temps,heart_health
+question : J'ai des bouffées de chaleur la nuit merci,hot_flashes
+Quels exercices sont bons pour les os,bone_health
+j'aimerais savoir si Je me sens irritable merci,mood_changes
+Comment améliorer mon sommeil aujourd'hui,sleep_issues
+j'aimerais savoir si Le sport aide-t-il pendant la ménopause merci,lifestyle
+"s'il te plaît, La vitamine D est-elle importante depuis quelque temps",bone_health
+je veux comprendre : Le risque cardiovasculaire augmente-t-il aujourd'hui,heart_health
+j'aimerais savoir si Quels changements de vie peuvent aider aujourd'hui,lifestyle
+question : Quels changements de vie peuvent aider merci,lifestyle
+"s'il te plaît, Je veux savoir quand consulter merci",medical_help
+"bonjour, Mes nuits sont très agitées que faire",sleep_issues
+j'aimerais savoir si La ménopause influence-t-elle le coeur aujourd'hui,heart_health
+j'aimerais savoir si Je veux améliorer ma santé cardiaque depuis quelque temps,heart_health
+Est-ce normal d'avoir des règles différentes,cycle_changes
+"bonjour, Quand faut-il demander de l'aide médicale est-ce normal",medical_help
+"s'il te plaît, Quand faut-il demander de l'aide médicale est-ce normal",medical_help
+Mes règles arrivent sans prévenir est-ce normal,cycle_changes
+"bonjour, Est-ce que la ménopause peut causer l'insomnie que faire",sleep_issues
+"bonjour, Comment protéger mes os après la ménopause depuis quelque temps",bone_health
+Les bouffées de chaleur sont-elles normales aujourd'hui,hot_flashes
+j'aimerais savoir si Je dors très mal depuis quelques mois merci,sleep_issues
+j'aimerais savoir si Mes nuits sont très agitées,sleep_issues
+"bonjour, Je veux prévenir les fractures",bone_health
+j'aimerais savoir si Mes nuits sont très agitées merci,sleep_issues
+je veux comprendre : Je me sens triste depuis quelque temps aujourd'hui,mood_changes
+j'aimerais savoir si La ménopause peut-elle affecter l'humeur merci,mood_changes
+Je me réveille souvent la nuit merci,sleep_issues
+question : Comment savoir si je suis en périménopause depuis quelque temps,cycle_changes
+j'aimerais savoir si Est-ce normal d'avoir des règles différentes aujourd'hui,cycle_changes
+je veux comprendre : Je me réveille trempée la nuit depuis quelque temps,hot_flashes
+je veux comprendre : L'alimentation peut-elle aider,lifestyle
+je veux comprendre : Quels signes ne pas ignorer est-ce normal,medical_help
+Les bouffées de chaleur sont-elles normales merci,hot_flashes
+question : Est-ce que la ménopause peut causer l'insomnie merci,sleep_issues
+"bonjour, Comment savoir si je suis en périménopause aujourd'hui",cycle_changes
+"s'il te plaît, La ménopause influence-t-elle le coeur",heart_health
+j'aimerais savoir si Comment protéger mes os après la ménopause merci,bone_health
+j'aimerais savoir si Est-ce que je dois prendre rendez-vous aujourd'hui,medical_help
+je veux comprendre : Je dors très mal depuis quelques mois aujourd'hui,sleep_issues
+Quand devrais-je consulter un médecin aujourd'hui,medical_help
+"bonjour, Je saute des règles depuis plusieurs mois",cycle_changes
+question : Comment protéger mes os après la ménopause,bone_health
+"s'il te plaît, Mon humeur change beaucoup",mood_changes
+La ménopause augmente-t-elle le risque d'ostéoporose aujourd'hui,bone_health
+"bonjour, Je suis fatiguée parce que je ne dors pas aujourd'hui",sleep_issues
+question : Dois-je surveiller mon cholestérol merci,heart_health
+Comment protéger mon coeur est-ce normal,heart_health
+"s'il te plaît, Comment gérer le stress merci",lifestyle
+je veux comprendre : La ménopause augmente-t-elle le risque d'ostéoporose que faire,bone_health
+j'aimerais savoir si Est-ce normal d'avoir des règles différentes que faire,cycle_changes
+j'aimerais savoir si Je pleure facilement et je ne comprends pas pourquoi merci,mood_changes
+je veux comprendre : J'ai des bouffées de chaleur la nuit,hot_flashes
+"bonjour, Mon cycle change beaucoup est-ce normal",cycle_changes
+"s'il te plaît, Je transpire beaucoup pendant mon sommeil depuis quelque temps",hot_flashes
+je veux comprendre : La vitamine D est-elle importante aujourd'hui,bone_health
+"s'il te plaît, Quels changements de vie peuvent aider est-ce normal",lifestyle
+j'aimerais savoir si Quelles habitudes sont utiles que faire,lifestyle
+"bonjour, Je me réveille trempée la nuit depuis quelque temps",hot_flashes
+question : Quels signes ne pas ignorer aujourd'hui,medical_help
+j'aimerais savoir si Est-ce que la ménopause peut causer l'insomnie est-ce normal,sleep_issues
+j'aimerais savoir si Quand faut-il demander de l'aide médicale que faire,medical_help
+"s'il te plaît, Je saute des règles depuis plusieurs mois depuis quelque temps",cycle_changes
+Je dors très mal depuis quelques mois merci,sleep_issues
+Quels exercices sont bons pour les os depuis quelque temps,bone_health
+je veux comprendre : La tension artérielle change-t-elle merci,heart_health
+Quels signes ne pas ignorer est-ce normal,medical_help
+Quelles habitudes sont utiles est-ce normal,lifestyle
+"bonjour, Mes règles sont irrégulières merci",cycle_changes
+"s'il te plaît, Le sport aide-t-il pendant la ménopause que faire",lifestyle
+"s'il te plaît, Je pleure facilement et je ne comprends pas pourquoi merci",mood_changes
+Je veux prévenir les fractures depuis quelque temps,bone_health
+"s'il te plaît, Je suis fatiguée parce que je ne dors pas que faire",sleep_issues
+question : Comment protéger mon coeur aujourd'hui,heart_health
+"s'il te plaît, Mon humeur change beaucoup que faire",mood_changes
+"s'il te plaît, Je veux améliorer ma santé cardiaque",heart_health
+"bonjour, La ménopause peut-elle affecter l'humeur est-ce normal",mood_changes
+j'aimerais savoir si Je me réveille souvent la nuit aujourd'hui,sleep_issues
+Mon cycle change beaucoup merci,cycle_changes
+"bonjour, Je veux prévenir les fractures est-ce normal",bone_health
+"bonjour, Mon cycle change beaucoup est-ce normal",cycle_changes
+"s'il te plaît, Je pleure facilement et je ne comprends pas pourquoi que faire",mood_changes
+question : Quels changements de vie peuvent aider est-ce normal,lifestyle
+je veux comprendre : Quelles habitudes sont utiles que faire,lifestyle
+"bonjour, Je me réveille souvent la nuit aujourd'hui",sleep_issues
+"bonjour, Quelles habitudes sont utiles est-ce normal",lifestyle
+question : Quels exercices sont bons pour les os merci,bone_health
+Mes règles sont irrégulières merci,cycle_changes
+je veux comprendre : Je veux améliorer ma santé cardiaque depuis quelque temps,heart_health
+question : Quand devrais-je consulter un médecin merci,medical_help
+La ménopause augmente-t-elle le risque d'ostéoporose merci,bone_health
+j'aimerais savoir si Est-ce normal d'avoir des règles différentes,cycle_changes
+"s'il te plaît, Je saute des règles depuis plusieurs mois depuis quelque temps",cycle_changes
+"bonjour, Mes règles sont irrégulières est-ce normal",cycle_changes
+"bonjour, Je transpire beaucoup pendant mon sommeil aujourd'hui",hot_flashes
+Dois-je penser au calcium,bone_health
+"bonjour, Quand faut-il demander de l'aide médicale depuis quelque temps",medical_help
+"s'il te plaît, Je transpire beaucoup pendant mon sommeil que faire",hot_flashes
+Comment calmer les sueurs nocturnes que faire,hot_flashes
+question : La ménopause augmente-t-elle le risque d'ostéoporose que faire,bone_health
+question : Quand faut-il demander de l'aide médicale est-ce normal,medical_help
+"s'il te plaît, La tension artérielle change-t-elle aujourd'hui",heart_health
+question : La ménopause influence-t-elle le coeur est-ce normal,heart_health
+je veux comprendre : Comment améliorer mon sommeil depuis quelque temps,sleep_issues
+je veux comprendre : Mon humeur change beaucoup depuis quelque temps,mood_changes
+"s'il te plaît, Quand faut-il demander de l'aide médicale que faire",medical_help
+j'aimerais savoir si Je me sens irritable merci,mood_changes
+question : La tension artérielle change-t-elle,heart_health
+j'aimerais savoir si Mes règles sont irrégulières est-ce normal,cycle_changes
+question : L'alimentation peut-elle aider que faire,lifestyle
+j'aimerais savoir si Quels signes ne pas ignorer que faire,medical_help
+je veux comprendre : Quels changements de vie peuvent aider merci,lifestyle
+je veux comprendre : Quand devrais-je consulter un médecin merci,medical_help
+je veux comprendre : Je saute des règles depuis plusieurs mois que faire,cycle_changes
+je veux comprendre : La vitamine D est-elle importante est-ce normal,bone_health
+je veux comprendre : Mes règles arrivent sans prévenir merci,cycle_changes
+"s'il te plaît, Je suis fatiguée parce que je ne dors pas que faire",sleep_issues
+je veux comprendre : Je veux améliorer ma santé cardiaque,heart_health
+question : Quels symptômes sont inquiétants merci,medical_help
+j'aimerais savoir si Pourquoi ai-je soudain très chaud,hot_flashes
+"s'il te plaît, Quels signes ne pas ignorer merci",medical_help
+j'aimerais savoir si Les bouffées de chaleur sont-elles normales merci,hot_flashes
+je veux comprendre : Je me sens triste depuis quelque temps est-ce normal,mood_changes
+question : Je veux améliorer ma santé cardiaque est-ce normal,heart_health
+"bonjour, J'ai des bouffées de chaleur la nuit merci",hot_flashes
+"s'il te plaît, Je suis fatiguée parce que je ne dors pas que faire",sleep_issues
+j'aimerais savoir si Je me réveille trempée la nuit aujourd'hui,hot_flashes
+j'aimerais savoir si Mes nuits sont très agitées merci,sleep_issues
+"s'il te plaît, Quels symptômes sont inquiétants aujourd'hui",medical_help
+Je suis fatiguée parce que je ne dors pas est-ce normal,sleep_issues
+La tension artérielle change-t-elle,heart_health
+question : Dois-je penser au calcium que faire,bone_health
+j'aimerais savoir si Comment calmer les sueurs nocturnes depuis quelque temps,hot_flashes
+"bonjour, Je suis fatiguée parce que je ne dors pas aujourd'hui",sleep_issues
+Mon cycle change beaucoup aujourd'hui,cycle_changes
+"s'il te plaît, La ménopause peut-elle affecter l'humeur merci",mood_changes
+"s'il te plaît, Que puis-je faire naturellement pour me sentir mieux que faire",lifestyle
+question : Comment protéger mon coeur est-ce normal,heart_health
+"s'il te plaît, Le sport aide-t-il pendant la ménopause aujourd'hui",lifestyle
+"s'il te plaît, Est-ce que la ménopause peut causer l'insomnie",sleep_issues
+L'alimentation peut-elle aider merci,lifestyle
+je veux comprendre : Comment gérer le stress que faire,lifestyle
+question : Quels symptômes sont inquiétants que faire,medical_help
+question : Le risque cardiovasculaire augmente-t-il,heart_health
+j'aimerais savoir si Comment protéger mon coeur que faire,heart_health
+j'aimerais savoir si La tension artérielle change-t-elle depuis quelque temps,heart_health
+j'aimerais savoir si Comment protéger mes os après la ménopause que faire,bone_health
+je veux comprendre : Le risque cardiovasculaire augmente-t-il est-ce normal,heart_health
+je veux comprendre : L'alimentation peut-elle aider merci,lifestyle
+"s'il te plaît, Comment savoir si je suis en périménopause merci",cycle_changes
+je veux comprendre : Que puis-je faire naturellement pour me sentir mieux aujourd'hui,lifestyle
+je veux comprendre : Comment améliorer mon sommeil,sleep_issues
+"s'il te plaît, Je dors très mal depuis quelques mois depuis quelque temps",sleep_issues
+je veux comprendre : Comment savoir si je suis en périménopause que faire,cycle_changes
+question : Comment calmer les sueurs nocturnes aujourd'hui,hot_flashes
+je veux comprendre : Je me réveille souvent la nuit est-ce normal,sleep_issues
+question : La ménopause peut-elle affecter l'humeur aujourd'hui,mood_changes
+j'aimerais savoir si Comment protéger mon coeur depuis quelque temps,heart_health
+"bonjour, Quels symptômes sont inquiétants aujourd'hui",medical_help
+j'aimerais savoir si Je veux prévenir les fractures que faire,bone_health
+j'aimerais savoir si Mes règles arrivent sans prévenir merci,cycle_changes
+j'aimerais savoir si Est-ce normal d'avoir des règles différentes,cycle_changes
+question : La vitamine D est-elle importante que faire,bone_health
+"bonjour, Mes règles arrivent sans prévenir",cycle_changes
+Quand faut-il demander de l'aide médicale depuis quelque temps,medical_help
+question : Est-ce que je dois prendre rendez-vous que faire,medical_help
+"s'il te plaît, Mon cycle change beaucoup est-ce normal",cycle_changes
+"s'il te plaît, Quels changements de vie peuvent aider que faire",lifestyle
+j'aimerais savoir si La ménopause augmente-t-elle le risque d'ostéoporose depuis quelque temps,bone_health
+"s'il te plaît, Mon humeur change beaucoup aujourd'hui",mood_changes
+Mes règles sont irrégulières est-ce normal,cycle_changes
+je veux comprendre : Je me réveille trempée la nuit merci,hot_flashes
+Pourquoi ai-je soudain très chaud,hot_flashes
+Quels exercices sont bons pour les os aujourd'hui,bone_health
+Dois-je surveiller mon cholestérol est-ce normal,heart_health
+"bonjour, La ménopause influence-t-elle le coeur merci",heart_health
+je veux comprendre : Le risque cardiovasculaire augmente-t-il aujourd'hui,heart_health
+"s'il te plaît, Le sport aide-t-il pendant la ménopause est-ce normal",lifestyle
+je veux comprendre : Dois-je penser au calcium,bone_health
+je veux comprendre : Je me sens irritable aujourd'hui,mood_changes
+je veux comprendre : Je me réveille trempée la nuit aujourd'hui,hot_flashes
+"s'il te plaît, Je suis plus anxieuse qu'avant",mood_changes
+question : Comment protéger mon coeur merci,heart_health
+je veux comprendre : J'ai des bouffées de chaleur la nuit aujourd'hui,hot_flashes
+je veux comprendre : Je me sens triste depuis quelque temps,mood_changes
+je veux comprendre : Je me sens triste depuis quelque temps depuis quelque temps,mood_changes
+je veux comprendre : Comment gérer le stress,lifestyle
+j'aimerais savoir si La ménopause peut-elle affecter l'humeur est-ce normal,mood_changes
+j'aimerais savoir si Mes règles arrivent sans prévenir que faire,cycle_changes
+j'aimerais savoir si Je pleure facilement et je ne comprends pas pourquoi que faire,mood_changes
+"bonjour, Dois-je surveiller mon cholestérol aujourd'hui",heart_health
+"bonjour, Mes nuits sont très agitées depuis quelque temps",sleep_issues
+"bonjour, Je saute des règles depuis plusieurs mois depuis quelque temps",cycle_changes
+"s'il te plaît, Dois-je surveiller mon cholestérol depuis quelque temps",heart_health
+je veux comprendre : Pourquoi ai-je soudain très chaud que faire,hot_flashes
+j'aimerais savoir si Est-ce normal d'avoir des règles différentes est-ce normal,cycle_changes
+question : Je veux savoir quand consulter depuis quelque temps,medical_help
+je veux comprendre : Que puis-je faire naturellement pour me sentir mieux est-ce normal,lifestyle
+"bonjour, Je veux prévenir les fractures aujourd'hui",bone_health
+j'aimerais savoir si Quelles habitudes sont utiles est-ce normal,lifestyle
+"bonjour, Quels exercices sont bons pour les os que faire",bone_health
+"bonjour, Je veux savoir quand consulter est-ce normal",medical_help
+je veux comprendre : Je me réveille trempée la nuit,hot_flashes
+Je me sens irritable,mood_changes
+"s'il te plaît, Je saute des règles depuis plusieurs mois merci",cycle_changes
+question : Je me sens triste depuis quelque temps est-ce normal,mood_changes
+"s'il te plaît, Quand devrais-je consulter un médecin est-ce normal",medical_help
+"bonjour, La vitamine D est-elle importante aujourd'hui",bone_health
+Est-ce que je dois prendre rendez-vous merci,medical_help
+je veux comprendre : La ménopause influence-t-elle le coeur aujourd'hui,heart_health
+Le risque cardiovasculaire augmente-t-il que faire,heart_health
+"s'il te plaît, Je me sens triste depuis quelque temps est-ce normal",mood_changes
+j'aimerais savoir si Comment protéger mon coeur est-ce normal,heart_health
+je veux comprendre : Mes nuits sont très agitées depuis quelque temps,sleep_issues
+La vitamine D est-elle importante depuis quelque temps,bone_health
+je veux comprendre : Quand faut-il demander de l'aide médicale aujourd'hui,medical_help
+question : Je veux prévenir les fractures depuis quelque temps,bone_health
+j'aimerais savoir si Comment savoir si je suis en périménopause que faire,cycle_changes
+question : La vitamine D est-elle importante,bone_health
+Je dors très mal depuis quelques mois depuis quelque temps,sleep_issues
+Dois-je surveiller mon cholestérol est-ce normal,heart_health
+"s'il te plaît, Je veux savoir quand consulter depuis quelque temps",medical_help
+j'aimerais savoir si J'ai des bouffées de chaleur la nuit,hot_flashes
+"bonjour, Est-ce normal d'avoir des règles différentes",cycle_changes
+question : La tension artérielle change-t-elle depuis quelque temps,heart_health
+je veux comprendre : Quels signes ne pas ignorer merci,medical_help
+"bonjour, Comment savoir si je suis en périménopause depuis quelque temps",cycle_changes
+La vitamine D est-elle importante,bone_health
+j'aimerais savoir si Le risque cardiovasculaire augmente-t-il merci,heart_health
+j'aimerais savoir si Mes règles arrivent sans prévenir,cycle_changes
+"bonjour, Je transpire beaucoup pendant mon sommeil depuis quelque temps",hot_flashes
+j'aimerais savoir si Que puis-je faire naturellement pour me sentir mieux merci,lifestyle
+"s'il te plaît, Je me réveille souvent la nuit merci",sleep_issues
+je veux comprendre : L'alimentation peut-elle aider aujourd'hui,lifestyle
+Mon cycle change beaucoup merci,cycle_changes
+je veux comprendre : Je dors très mal depuis quelques mois depuis quelque temps,sleep_issues
+Je me sens irritable merci,mood_changes
+"bonjour, Comment gérer le stress aujourd'hui",lifestyle
+j'aimerais savoir si Quels changements de vie peuvent aider est-ce normal,lifestyle
+question : Les bouffées de chaleur sont-elles normales est-ce normal,hot_flashes
+j'aimerais savoir si Je suis plus anxieuse qu'avant,mood_changes
+j'aimerais savoir si La ménopause augmente-t-elle le risque d'ostéoporose aujourd'hui,bone_health
+question : Comment protéger mes os après la ménopause est-ce normal,bone_health
+j'aimerais savoir si Que puis-je faire naturellement pour me sentir mieux depuis quelque temps,lifestyle
+Quels symptômes sont inquiétants merci,medical_help
+je veux comprendre : Pourquoi ai-je soudain très chaud aujourd'hui,hot_flashes
+Quels changements de vie peuvent aider depuis quelque temps,lifestyle
+"s'il te plaît, Je dors très mal depuis quelques mois depuis quelque temps",sleep_issues
+"s'il te plaît, Mon cycle change beaucoup",cycle_changes
+question : Comment améliorer mon sommeil,sleep_issues
+Est-ce que je dois prendre rendez-vous que faire,medical_help
+"bonjour, Quels symptômes sont inquiétants",medical_help
+je veux comprendre : L'alimentation peut-elle aider depuis quelque temps,lifestyle
+"bonjour, Comment améliorer mon sommeil est-ce normal",sleep_issues
+je veux comprendre : Comment savoir si je suis en périménopause depuis quelque temps,cycle_changes
+je veux comprendre : La ménopause peut-elle affecter l'humeur que faire,mood_changes
+"bonjour, Je veux prévenir les fractures aujourd'hui",bone_health
+je veux comprendre : Je pleure facilement et je ne comprends pas pourquoi merci,mood_changes
+je veux comprendre : Que puis-je faire naturellement pour me sentir mieux depuis quelque temps,lifestyle
+question : Je me réveille souvent la nuit merci,sleep_issues
+question : Quand devrais-je consulter un médecin est-ce normal,medical_help
+"bonjour, La ménopause influence-t-elle le coeur merci",heart_health
+j'aimerais savoir si Est-ce que la ménopause peut causer l'insomnie que faire,sleep_issues
+Je me sens irritable,mood_changes
+question : Je suis fatiguée parce que je ne dors pas que faire,sleep_issues
+je veux comprendre : Le sport aide-t-il pendant la ménopause aujourd'hui,lifestyle
+"bonjour, Pourquoi ai-je soudain très chaud que faire",hot_flashes
+Je suis plus anxieuse qu'avant aujourd'hui,mood_changes
+question : Je me sens irritable,mood_changes
+"s'il te plaît, Pourquoi ai-je soudain très chaud merci",hot_flashes
+question : Je transpire beaucoup pendant mon sommeil merci,hot_flashes
+j'aimerais savoir si Quelles habitudes sont utiles aujourd'hui,lifestyle
+"bonjour, Les bouffées de chaleur sont-elles normales depuis quelque temps",hot_flashes
+question : Quelles habitudes sont utiles est-ce normal,lifestyle
+je veux comprendre : Mon humeur change beaucoup depuis quelque temps,mood_changes
+"s'il te plaît, Mes règles arrivent sans prévenir",cycle_changes
+Comment calmer les sueurs nocturnes aujourd'hui,hot_flashes
+j'aimerais savoir si Le risque cardiovasculaire augmente-t-il aujourd'hui,heart_health
+Pourquoi ai-je soudain très chaud merci,hot_flashes
+j'aimerais savoir si La ménopause influence-t-elle le coeur est-ce normal,heart_health
+question : Je me réveille trempée la nuit merci,hot_flashes
+"s'il te plaît, La ménopause peut-elle affecter l'humeur merci",mood_changes
+question : Dois-je penser au calcium merci,bone_health
+Je me sens triste depuis quelque temps est-ce normal,mood_changes
+Comment protéger mes os après la ménopause est-ce normal,bone_health
